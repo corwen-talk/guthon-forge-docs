@@ -1,0 +1,8 @@
+{
+  "version": "0.1.2",
+  "tag": "v0.1.2",
+  "published": "2026-11-27T03:32:43.253Z",
+  "source": "https://raw.githubusercontent.com/corwen-talk/guthon-forge-docs/releases/",
+  "notes": "https://corwen-talk.github.io/guthon-forge-docs/reference/changelog",
+  "summary": "DATABASE 工作区同步大型主库时 30 秒超时（「读取 page 失败：context deadline exceeded」）：改为先只读取对象清单和版本号，再分批读取新增或有变化对象的内容（页面每批 50 个）；同步大约 4000 "
+}
